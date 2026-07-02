@@ -1,0 +1,12 @@
+addi x11,x0,2
+start: addi x23,x0,45
+addi x10,x23,45
+mul x10,x10,x11
+add x23,x23,x0
+beq x10,x23,start
+rst
+addi x25,x0,200
+loop: addi x20,x20,25
+bne x25,x20,loop
+rst
+halt

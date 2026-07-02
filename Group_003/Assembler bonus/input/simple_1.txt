@@ -1,0 +1,11 @@
+addi x10,x0,5
+addi x9,x0,2
+mul x11,x9,x10
+rst
+addi x10,x0,5
+addi x9,x0,2
+mul x11,x9,x10
+rvrs x31,x11
+mul x28,x10,x11
+rst
+halt

@@ -1,0 +1,8 @@
+addi x10,x0,2
+addi x28,x0,1024
+add x5,x10,x0
+loop: mul x10,x5,x10
+bne x28,x10,loop
+rvrs x31,x10
+rst
+halt
